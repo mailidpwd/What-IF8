@@ -1,0 +1,6 @@
+{
+  "name": "LifeSandbox AI",
+  "description": "Simulate multi-scenario future life decisions across Career, Finance, Startup, Health, Relationships, and Education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
